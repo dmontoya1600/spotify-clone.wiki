@@ -1,7 +1,7 @@
 # User Stories
 
 ## Songs/Playlist CRUD
-### As a user i would like to create, edit, and delete playlists
+### As a user I would like to create, edit, and delete playlists
 * See option to create a playlist
 * See option to edit name and arrangement of playlist
 
@@ -12,12 +12,16 @@
 
 
 ## Search
-### As a user i would like to be able to search for songs or playlists.
+### As a user I would like to be able to search for songs or playlists.
 * Type into a search bar to get a list of songs and playlists
 
-## Continuous play while navigating site
-### As a user i would like to be able to hear other user's playlists.
-* View a music player 
+## Continuous play while navigating site.
+### As a user I would like to be able to listen to music while navigating site.
+* View and interact with the music player. 
 
 ## Following playlists/Friending users
-### As a user i would like to be able to follow a playlist
+### As a user I would like to be able to follow a playlist.
+* View and interact with a follow button.
+
+### As a user I would like to add other users as friends.
+*View and interact with an add friend button.
