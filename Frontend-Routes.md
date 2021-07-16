@@ -1,0 +1,39 @@
+# User-facing Routes
+---
+## `/login`
+### Log-in Page
+This page displays a log in form
+ - `GET /login`
+ - `POST /login`
+
+## `/signup`
+### Sign Up Page
+Will display a signup form.
+ - `GET /signup`
+ - `POST /signup`
+
+## `/`
+### Homepage
+This page displays featured playlists
+ - `GET /`
+
+## `/playlists`
+### Playlists Page
+This page displays user's playlist
+ - `GET /playlist` 
+ - `POST /playlist`
+
+## `/playlist/:id`
+### View and edit specific playlist
+This page displays specific playlist
+ - `GET /playlist/:id`
+ - `POST /playlist/:id`
+ - `DELETE /playlist:id`
+
+## `/search`
+### Search for songs and playlists
+This page shows us a search bar
+ - `GET /search`
+ - `POST /search/:name`
+
+
