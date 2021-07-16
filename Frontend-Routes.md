@@ -36,4 +36,11 @@ This page shows us a search bar
  - `GET /search`
  - `POST /search/:name`
 
+## `/liked-playlists`
+### View and edit page content
+This page displays saved playlists
+ - `GET /liked-playlists`
+ - `DELETE /liked-playlists/:id`
+
+
 
