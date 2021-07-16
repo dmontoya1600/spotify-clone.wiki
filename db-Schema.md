@@ -1,1 +1,1 @@
-![](https://github.com/dmontoya1600/spotify-clone/blob/main/Untitled.png)
+![](https://github.com/dmontoya1600/spotify-clone/blob/main/db_schema.png)
