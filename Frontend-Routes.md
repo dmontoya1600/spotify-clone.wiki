@@ -42,9 +42,5 @@ This page displays saved playlists
  - `GET /liked-playlists`
  - `DELETE /liked-playlists/:id`
 
-## `/user/:id`
-### View and edit user page
-This page displays user page
- - `GET /user/:id`
- - `PATCH /user/:id`
+
 
